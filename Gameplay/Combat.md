@@ -27,10 +27,12 @@ No more different modeled paddles! Blunt weapons tend to have high base damage, 
 
 All weapons can now cause stagger and critically strike. Blunt weapons have a much higher chance to cause stagger, while Blade weapons have a higher chance to critically strike. The exact amounts depend on the specific weapon type. Stagger chance is also doubled with power attacks for all weapons. Stagger is based on the attacker's Strength and the victim's Endurance, and critical strikes are based on the attacker's Luck.
 
-- Can perform power attacks with one button instead of holding left click.
-- 10% to 30% damage buff on counter attacks from Perfect Dodge/Block within 5s window.
-- Counter attacks ragdoll the enemy based on an enemy strength roll, each 10 strength give 9% resistance
+After successfully executing a timed block or dodge, you will be able to use a counter attack (indicated by the reticle changing color). Counter attacks have a chance to ragdoll the enemy based on an enemy strength roll, and a 10% to 30% damage buff on your next attack within a 5s window.
+
 ***
+## LOCK ON
+- You can lock on to enemies using the middle mouse button, or RS on controller.
+
 ## DODGING
 >[!TIP]
 >Most of the below features can be configured in mods\Ultra Combat V2 - Fixed Edition\UE4SS\UltraCombat\scripts\config.lua. You can find valid key inputs [here](https://unrealcommunity.wiki/list-of-key/gamepad-input-names-j9c5mqou) to change keybinds.<br/>
@@ -73,19 +75,4 @@ All weapons can now cause stagger and critically strike. Blunt weapons have a mu
 - Headshot damage based on marksman & sneak skill- 1.1x to 2x for Marksman.
 - Sneak damage is additive on top of headshot damage, up to +50% sneak damage (at 100 Sneak) if undetected.
 - Reticle will change colors to indicate Headshot.
-***
-## SLOWMO
-***
-#### Hitstop
-- Weapon-specific duration and intensity.
-- Attack type modifiers (light, power, sneak, blocked).
-- Cooldown system to prevent overlap with main slowmo effects.
-
-#### Killcam
-- Occurs on 50% of all kills. Then, will occur on 100% of all headshots and perfect dodge/block(s) unless the enemy's max health is below 50% of the players max health (this is to prevent slowmo's on trash mobs)
-- Global 2s duration.
-- Slows to 40% speed.
-
-#### Quickwheel
-- Will slow to 10% upon opening the quick wheel.
 ***
