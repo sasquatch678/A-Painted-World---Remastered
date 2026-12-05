@@ -32,7 +32,7 @@
 - Improved Wheels Plus
 - Configurable Tempering Levels - incompatible with Mastery - Skill Trees
 - Quick Loot - OBRE - redundant
-- Mad Experience
+- Mad Experience - redundant
 - Mad Mod Config Menu - MCM-style Menus for Oblivion Remastered - redundant
 - ConsoleUtils - UE4SS - redundant
 - No Auto Saves - no longer needed as an option
