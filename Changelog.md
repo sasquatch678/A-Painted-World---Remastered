@@ -1,5 +1,59 @@
 ![banner image](https://raw.githubusercontent.com/sasquatch678/A-Painted-World---Remastered/refs/heads/main/Images/sunrise.png)
 
+# <p align="center">1.2.0 / Revision 21</p>
+
+***
+
+## ADDED
+- Spell Light Dynamic Shadows
+- Mainspring Loader (MSPR)
+- Enemy Threat - MSPR
+- Resource HUD - MSPR
+- NPC Dialogue Handoff Fix (OBSE64)
+- Door Close SFX
+- Ghostly Ghost
+- Spicy Spider
+- Unique Artifacts - Sinweaver - Replacer
+- Sinweaver Replacer 1.2 Patch
+- Mastery - Skill Trees - XP and Balance - MSPR
+- Quest Completionist
+- Oblivion Symphonic Variations Music (optional)
+- First Person Body (optional, disabled by default) - might be buggy, needs more testing
+- BETA - Refined Cooking UI for Core Survival
+
+***
+
+## UPDATED
+- Oblivion Remastered Performance Fix
+
+***
+
+## REMOVED
+- Improved Wheels Plus
+- Configurable Tempering Levels - incompatible with Mastery - Skill Trees
+- Quick Loot - OBRE - redundant
+- Mad Experience
+- Mad Mod Config Menu - MCM-style Menus for Oblivion Remastered - redundant
+- ConsoleUtils - UE4SS - redundant
+- No Auto Saves - no longer needed as an option
+
+***
+
+## CHANGES
+- optional mods in mo2 will now automatically disable conflicting mods
+- fatigue now affects damage, natively through the game itself. no buggy ue4ss script
+- bandits now scale 1:1 with the player (as in vanilla) - was +1 to the player's level
+- disabled faction starts as they have bugs I am yet unable to solve - might be temporary or permanent
+- added additional points to go back when choosing starting location in the alternate start mod
+
+***
+
+## BUG FIXES
+- significantly reduced frequency of crashes when starting a new game
+
+***
+
+
 # <p align="center">1.1.18 / Revision 19</p>
 
 ***
