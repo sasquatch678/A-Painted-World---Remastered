@@ -74,5 +74,5 @@ After successfully executing a timed block or dodge, you will be able to use a c
 #### Headshot 
 - Headshot damage based on marksman & sneak skill- 1.1x to 2x for Marksman.
 - Sneak damage is additive on top of headshot damage, up to +50% sneak damage (at 100 Sneak) if undetected.
-- Reticle will change colors to indicate Headshot.
+- Headshots will also stagger enemies.
 ***
