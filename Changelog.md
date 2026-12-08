@@ -1,5 +1,63 @@
 ![banner image](https://raw.githubusercontent.com/sasquatch678/A-Painted-World---Remastered/refs/heads/main/Images/sunrise.png)
 
+# <p align="center">1.2.1 / Revision 22</p>
+
+***
+
+## ADDED
+- Prison Chains Redux
+- Unarmored Gloves
+- Oblivion Reimagined NPC and Faction Overhaul
+- Torch Position Fix
+
+***
+
+## UPDATED
+- Glorious Holes of Oblivion (GHO)
+- Oblivion Remastered Performance Fix
+- Mastery - Skill Trees - XP and Balance - MSPR
+- Resource HUD - MSPR
+
+***
+
+## REMOVED
+- Unique Elemental Spells - redundant with skill trees, no more green frost magic
+- Bound Weapon Perks - redundant with skill trees
+- Marksman Fatigue Perk Rebalanced - redundant with skill trees
+- Swift Claymore - incompatible with Kei Animations. Twohanded weapons have also already been custom patched to be better balanced so it's unnecessary
+- First Person Body - crashes
+- Reduced Climbing Penalty - I've come full circle on this and actually like that the remaster has you move more slowly up slopes
+- Ascension - Rarer Loot - implemented my own values halfway between this plugin and vanilla because getting loot is fun - dungeon delving and picking locks should feel more worthwhile as a result
+
+***
+
+## CHANGES
+- smithing ores are now leveled when the unleveled path is disabled - no longer able to find ebony ore at level one
+- ingots and ores of more rare materials are now more valuable, previously all were worth the same amount
+- "bone" undead now have bonus armor, but are weak to blunt weapons
+- "flesh" undead now restore additional health over time
+- all undead now have a weakness to fire
+- enemies drawing from the conjuration spell list no longer summon golden saints or dark seducers as this was modded behavior and felt out of place while in Cyrodiil
+- imp spells now cost magicka so they can actually run out, their elemental cloak spell has been removed, and their heal only lasts 3s (was 5s)
+- food items now have the first effect listed as ""Restore Health Out of Combat" rather than "Script Effect"
+- alchemy vendors no longer sell food items, as it doesn't really make sense for them to do so with food having its own unique purpose outside of alchemy. Publican merchants now sell more food to offset this.
+- tweaks to stealth variables to make the player harder to detect while not in line of sight and less likely to pull from behind walls
+- major improvements to variety in creature leveled lists and creature level scaling for both the default and unleveled patch
+- merged core survival patches into the base mod, so you dont have to use as many plugin slots
+- Wear Robes With Boots Gloves Greaves now includes robes/clothing from the Shivering Isles
+- discovering a location now gives twice as much XP
+- removed some music tracks which I found annoying or didn't fit well
+
+***
+
+## BUG FIXES
+- fixed an issue with the Orc passive that made them effectively immortal at low health
+- fixed an issue when accepting Hunter contracts, they were giving the Guard contract instead
+- reduced the aggression of Shady Sam so he won't become hostile if the player unsheathes their weapon while having low personality (vanilla bug)
+
+***
+
+
 # <p align="center">1.2.0 / Revision 21</p>
 
 ***
