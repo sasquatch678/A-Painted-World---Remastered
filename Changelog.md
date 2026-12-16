@@ -20,7 +20,7 @@
 - Aiorta's Enchantment Adjustments
 - Tidy Up
 - Roll Up The Scrolls
-- No AutoSaves - adds stability and reduces stutter - optional, enabled by default
+- No AutoSaves - increases stability and reduces stutter - optional, enabled by default
 - Weightless Hub - optional, disabled by default. Can pick by category or AIO
 
 ***
