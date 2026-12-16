@@ -1,6 +1,6 @@
 ![banner image](https://raw.githubusercontent.com/sasquatch678/A-Painted-World---Remastered/refs/heads/main/Images/sunrise.png)
 
-# <p align="center">1.2.2 / Revision 25</p>
+# <p align="center">1.2.2 / Revision 26</p>
 
 ***
 
