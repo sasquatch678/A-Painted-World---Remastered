@@ -20,7 +20,6 @@
 - Aiorta's Enchantment Adjustments
 - Tidy Up
 - Roll Up The Scrolls
-- No AutoSaves - increases stability and reduces stutter - optional, enabled by default
 - Weightless Hub - optional, disabled by default. Can pick by category or AIO
 
 ***
@@ -38,6 +37,7 @@
 - Auto-Confirm Quantity and Barter Prompts - redundant, Turpentine has the same feature
 - Invisibility and Chameleon Visuals Fix - redundant, the performance patch now fixes this on its own
 - EnchantFormFix - Enchant Modded Items - crashes on load screens
+- HUD Patch for Core Survival - confirmed as a frequent cause of crashes during load screens
 - Melee Stagger UE4SS - incompatible with Mastery Perk system
 - Dungeon Tracker - I genuinely don't understand the use for this mod since a cleared dungeon will respawn in 3 days anyway which resets the tag, and I'm not convinced it's entirely stable
 - County Bounties the placement of the bounty parchments within inns causes tons of clipping and are often floating in midair. the menus are extremely delayed, and there's also just no need for them, between the infinitum mods and jobs of oblivion there is already plenty of "filler" content
