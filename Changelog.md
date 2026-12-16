@@ -1,5 +1,88 @@
 ![banner image](https://raw.githubusercontent.com/sasquatch678/A-Painted-World---Remastered/refs/heads/main/Images/sunrise.png)
 
+# <p align="center">1.2.2 / Revision 25</p>
+
+***
+
+## ADDED
+- Robe Clipping Fixes
+- Bow Undraw - MSPR
+- Display Case Glare Fix
+- Clutter Glare Fix
+- Alert Enemies
+- Shadows Reworked (with fog reduction)
+- No Training Limit (or retroactive limit) OBSE
+- Spellmaking Unleashed
+- Simple Save Notification
+- Attics Custom Virtue Points
+- Menus Revamped
+- Immersive Trade
+- Simple Bounty System
+- Aiorta's Enchantment Adjustments
+- Tidy Up
+- Roll Up The Scrolls
+- No AutoSaves - adds stability and reduces stutter - optional, enabled by default
+- Weightless Hub - optional, disabled by default. Can pick by category or AIO
+
+***
+
+## UPDATED
+- Resource HUD - MSPR
+- Oblivion Remastered Performance Fix
+- Enemy Threat - MSPR
+- Mainspring Loader (MSPR)
+- Mastery - Skill Trees - XP and Balance - MSPR
+
+***
+
+## REMOVED
+- Auto-Confirm Quantity and Barter Prompts - redundant, Turpentine has the same feature
+- Invisibility and Chameleon Visuals Fix - redundant, the performance patch now fixes this on its own
+- EnchantFormFix - Enchant Modded Items - crashes on load screens
+- Melee Stagger UE4SS - incompatible with Mastery Perk system
+- Dungeon Tracker - I genuinely don't understand the use for this mod since a cleared dungeon will respawn in 3 days anyway which resets the tag, and I'm not convinced it's entirely stable
+- County Bounties the placement of the bounty parchments within inns causes tons of clipping and are often floating in midair. the menus are extremely delayed, and there's also just no need for them, between the infinitum mods and jobs of oblivion there is already plenty of "filler" content
+- Nerfed Damage Enchantments
+
+***
+
+## CHANGES
+- increased health granted from each point of endurance by 25%
+- removed all changes that the modlist makes to food and out of combat health regen - players who want survival type mechanics are using Core Survival anyway which already gives a purpose to food. These tweaks were forcing players who don't want survival to play with survival mechanics
+- the imperial greater power "Voice of the Emperor" no longer silences - it is an aoe calm instead. the long duration silence was incredibly annoying to deal with when cast by imperial npcs
+- major enchanting overhaul - all magic effects are now available for enchanting, and there's been a major rebalancing to all enchanting mechanics to ensure powerful effects can't scale out of control while also bringing up regular enchantments to match the magnitudes of gear you could find or enchant with sigil stones
+- the arena basin will now also dispel any lingering spell effects in addition to restoring health/magicka/fatigue
+- physical techniques are now labeled by the skill they come from, so it doesn't seem like you're just getting random powers
+- the magicka cost of all physical techniques has been normalized to 50 magicka for all ranks (was 20,40,60,80) - often the increasing magicka cost would outweigh the benefit you were gaining from a new rank, making you wish you could have just kept the old rank
+- fully redesigned the physical techniques available for blade, blunt, marksman, and block to be more engaging. many techniques have also been buffed to make them more interesting and useable
+- the Lord lesser power now only adds weakness to normal weapons (the physical counterpart to the Apprentice)
+- birthsigns which damage an attribute now only damage 1 point of that attribute (was 3)
+- arena raiments no longer have any value (as in vanilla), since even with a value of 1 their enchantments allow you to sell the items for an extremely high amount of gold
+- mythic dawn robes and hoods no longer have any value (as in vanilla), since even with a value of 1 their enchantments allow you to sell them and come right out of the sewers with over 2k gold in value. the enchantments have been slightly buffed accordingly, since they no longer need to be balanced around gold value
+- sigil stones now have value, starting at 250g and scaling by an additional 250 for each tier
+- gems, clothing, and other clutter are worth significantly more
+- brooms can now be used to tidy cells to their original state - useful for physics mishaps
+- the gift of charity spell from giving coins to beggars now fortifies personality and mercantile by 15 (was just mercantile by 10)
+- to clean up the optional section, the Cooking UI for Core Survival is now automatically enabled when enabling Core Survival
+- disabling Guild Advancement in the optional section will now also disable the higher fenced goods requirement to progress in the Thieves Guild
+- training is now 50% less expensive and leftover training carries over to the next level
+- with Mastery as the leveling system, skill ups now grant half of the character xp they previously did
+- attributes now cost more virtue points to increase as they become higher - 2 virtues from 70-84, 3 virtues from 85-100
+- refinements to some npc appearances
+
+***
+
+## BUG FIXES
+- flare is now considered a starting spell when destruction is chosen as a major skill
+- fixed a bug which allowed rumors to be heard about the emperor's death before starting the main quest
+- fixed a bug which could prevent the dialogue option to quit playing from appearing when playing the "Guess how many Septims" minigame
+- fixed an issue where some Shivering Isles enemies weren't leveled when the unleveled patch was disabled (ie. Knights of Order)
+- fixed an issue where many Shivering Isles creatures were capped at level 3, despite having multiple enemy ranks that appear at different player levels (vanilla issue)
+- fixed a crash which could occur when entering Arborwatch
+
+***
+
+
 # <p align="center">1.2.1 / Revision 22</p>
 
 ***
