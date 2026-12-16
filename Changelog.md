@@ -9,7 +9,6 @@
 - Bow Undraw - MSPR
 - Display Case Glare Fix
 - Clutter Glare Fix
-- Alert Enemies
 - Shadows Reworked (with fog reduction)
 - No Training Limit (or retroactive limit) OBSE
 - Spellmaking Unleashed
