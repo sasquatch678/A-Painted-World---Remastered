@@ -21,6 +21,7 @@
 - Champion's Ballad - (Experience + Static Skill Leveling) - optional, disabled by default
 - True Transmog
 - Horseback Combat
+- Wizard Hats
 - Arcane Soundtrack - over 50 new music tracks
 
 ***
