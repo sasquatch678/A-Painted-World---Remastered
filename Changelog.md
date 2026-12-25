@@ -1,5 +1,58 @@
 ![banner image](https://raw.githubusercontent.com/sasquatch678/A-Painted-World---Remastered/refs/heads/main/Images/sunrise.png)
 
+# <p align="center">1.2.3 / Revision 27</p>
+
+***
+
+## ADDED
+- UE4SS Stability Fixes - Gamethread Shim - Lua Crash Tracer
+- Gas Trap Bug Fix
+- Placeable Mannequins
+- Oblivion Renamer - Custom Spells and Enchanted Items
+- Frenzy on Guards
+- Cyrodiil Name Generator
+- Show All Active Quest Markers on Map
+- Off-Hand Staves
+- Off-hand Staves - Post 1.2 Compatibility Patch
+- Combat Slide
+- RMU-NPCAM-NBO - True Fix
+- SM Hide Script Optimization Patch
+- Oblivion Foliage Motion Fix
+- Champion's Ballad - (Experience + Static Skill Leveling) - optional, disabled by default
+- True Transmog
+- Horseback Combat
+- Arcane Soundtrack - over 50 new music tracks
+
+***
+
+## UPDATED
+- UE4SS
+- Mastery - Skill Trees - XP and Balance - MSPR
+- Oblivion Remastered Performance Fix
+- Smithing
+- Immersive Trade
+- Reshade
+
+***
+
+## REMOVED 
+- Core Survival - replaced with my own survival mod
+- Roll up the Scrolls - I really dislike how busy the texture is, makes it hard to actually read
+
+***
+
+## CHANGES
+- DLSS Ray Reconstruction can now be enabled from the ingame options menu - needs a gpu that supports it
+- all mod added flora in the imperial city now has proper ownership assigned - no more freebies
+- bow headshots no longer cause stagger as the stagger animation is longer than the time it takes to draw a bow - this made it a bit too easy to permanently stunlock enemies
+- intelligence no longer has an effect on magnitudes in the enchanting/spellmaking menu - only price, maximum caps, and soul gem capacity
+- increased the fatigue cost to start drawing a bow to 25 (was 8)
+- shields from the two deluxe edition quests now have comparable armor ratings to all other shields in the game
+- increased the amount of damage that can go through a block from 10% to 50%
+- implemented my own new survival system that doesn't punish the player for neglecting needs, but does reward the player for interacting with the systems. this is no longer an optional mod, since it can be ignored with no downsides.
+
+***
+
 # <p align="center">1.2.2 / Revision 26</p>
 
 ***
