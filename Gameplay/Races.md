@@ -58,11 +58,11 @@ All races now have one passive and one greater power which can be augmented by t
 ### Imperial
 
 ﻿*Passive* - Bulwark of Cyrodiil - Gain 15 points of Shield. <br/>
-﻿*Power* - Voice of the Emperor - Silence all enemies around you and Calm a target for 120 seconds.
+﻿*Power* - Voice of the Emperor - Calm all enemies around you for 60 seconds.
 
-- ﻿Hestra - Voice of the Emperor now Commands a target instead of Calms.
-- ﻿Reman - Voice of the Emperor no longer Silences or Calms. Instead it Rallies all nearby allies and Fortifies their Endurance by 100 points. These effects are halved on yourself.
-- ﻿Sidri-Ashak - Voice of the Emperor becomes a Lesser Power, but no longer causes Silence, lasts 30 seconds, and costs 75 magicka.
+- ﻿Hestra - Voice of the Emperor now Commands instead of Calms.
+- ﻿Reman - Voice of the Emperor no longer Calms. Instead it Rallies all nearby allies and Fortifies their Endurance by 100 points. These effects are halved on yourself.
+- ﻿Sidri-Ashak - Voice of the Emperor becomes a Lesser Power, lasts 30 seconds, and costs 75 magicka.
 ***
 ### Khajiit
 
@@ -84,7 +84,7 @@ All races now have one passive and one greater power which can be augmented by t
 ***
 ### Orc
 
-﻿*Passive* - Malacath's Scorn - When you are below 33% base Health, Fortify Strength 25 points and Restore Health 1/s. <br/>
+﻿*Passive* - Malacath's Scorn - When you are below 33% base Health, Fortify Strength 25 points and Restore Health 2/s. <br/>
 ﻿*Power* - Berserk - Fortify Strength 50 points and Resist Normal Weapons 50% for 120 seconds.
 
 - ﻿Hestra - Berserk now also Fortifies Blade, Blunt, and Hand to Hand by 50 points for 120 seconds.
