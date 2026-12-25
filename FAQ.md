@@ -10,11 +10,5 @@ Commit a crime ([or become falsely accused of one](https://en.uesp.net/wiki/Obli
 **How do I take screenshots?** </br>
 Press L to hide the UI and press Print Screen.
 
-**Why doesn't the levelup bar display my progress in the character menu?** </br>
-This is an issue with the [Mad Experience](<https://www.nexusmods.com/oblivionremastered/mods/4881?tab=description>) mod. You can press Y to see a temporary notification in the top right of your current level progress.
-
-**How do I open the MCM?** </br>
-Press F12. Here you can change many combat and difficulty related settings, as well as those with Mad Experience.
-
 **What are TamrielLeveledRegion.esp and AltarGymNagivation.esp and why are they disabled?** </br>
 They ship with the base game and are disabled there too. I don't know what they do or why Bethesda ships them. You should not enable them.
