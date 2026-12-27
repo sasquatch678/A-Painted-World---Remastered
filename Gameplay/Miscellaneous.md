@@ -50,8 +50,7 @@ Show devotion to a Divine by visiting their Altars and Praying out in the world.
 
 #### BLESSINGS
 Blessings are received by visiting an altar, and build up a moderate amount of Devotion. Works similarly to vanilla, but scale the more you use them. The bonuses for each tier of devotion are listed below.
-<details>
-  <summary>Click to expand</summary>
+
 | Divine    | Tier 1 Blessing | Tier 2 Blessing | Tier 3 Blessing |
 |:--------------:|:-------------:|:-------------:|:-------------:|
 | Akatosh | +5 Speed, Cure Disease & Restore Speed | +10 Speed, Cure Disease & Restore Speed | +15 Speed, Cure Disease & Restore Speed, +10 Athletics, Acrobatics, Light Armor |
@@ -63,7 +62,6 @@ Blessings are received by visiting an altar, and build up a moderate amount of D
 | Stendarr | +5 Armor Rating, Cure Disease & Restore Endurance | +10 Armor Rating, Cure Disease & Restore Endurance | +15 Armor Rating, Cure Disease & Restore Endurance, +10 Armorer, Block, Heavy Armor |
 | Talos | +5 Strength, Cure Disease & Restore Strength | +10 Strength, Cure Disease & Restore Strength | +15 Strength, Cure Disease & Restore Strength, +10 Blade, Blunt, Hand to Hand |
 | Zenithar | +5 Luck, Cure Disease & Restore Luck | +10 Luck, Cure Disease & Restore Luck | +10 Luck, Cure Disease & Restore Luck, +5 All skills
-</details>
 
 #### PRAYERS
 Prayers are learned by visiting an altar, and can be used once a day. They grant a blessing of tier 1 strength and build up a small amount of Devotion. Praying while out on adventure will often increase the strength of your next altar blessing﻿﻿.
