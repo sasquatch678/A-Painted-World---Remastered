@@ -50,7 +50,8 @@ Show devotion to a Divine by visiting their Altars and Praying out in the world.
 
 #### BLESSINGS
 Blessings are received by visiting an altar, and build up a moderate amount of Devotion. Works similarly to vanilla, but scale the more you use them. The bonuses for each tier of devotion are listed below.
-
+<details>
+  <summary>Click to expand</summary>
 | Divine    | Tier 1 Blessing | Tier 2 Blessing | Tier 3 Blessing |
 |:--------------:|:-------------:|:-------------:|:-------------:|
 | Akatosh | +5 Speed, Cure Disease & Restore Speed | +10 Speed, Cure Disease & Restore Speed | +15 Speed, Cure Disease & Restore Speed, +10 Athletics, Acrobatics, Light Armor |
@@ -62,7 +63,7 @@ Blessings are received by visiting an altar, and build up a moderate amount of D
 | Stendarr | +5 Armor Rating, Cure Disease & Restore Endurance | +10 Armor Rating, Cure Disease & Restore Endurance | +15 Armor Rating, Cure Disease & Restore Endurance, +10 Armorer, Block, Heavy Armor |
 | Talos | +5 Strength, Cure Disease & Restore Strength | +10 Strength, Cure Disease & Restore Strength | +15 Strength, Cure Disease & Restore Strength, +10 Blade, Blunt, Hand to Hand |
 | Zenithar | +5 Luck, Cure Disease & Restore Luck | +10 Luck, Cure Disease & Restore Luck | +10 Luck, Cure Disease & Restore Luck, +5 All skills
-
+</details>
 #### PRAYERS
 Prayers are learned by visiting an altar, and can be used once a day. They grant a blessing of tier 1 strength and build up a small amount of Devotion. Praying while out on adventure will often increase the strength of your next altar blessing﻿﻿.
 
@@ -156,6 +157,8 @@ Betrayals occur when you switch from one Divine to another. Betrayals reset your
 Pick up a Job Contract from an innkeeper (buy) and read it. You will then have the choice between various jobs. Once you make your choice, the client will detail their request. If you accept, the contract begins! A Job Book will be given to you for your very first contract. This book contains various information to help you complete your contracts. The contract’s progress depends on the job: some require making deliveries, being proactive, having certain components, etc. Payment is collected upon reaching the delivery point (or directly on-site for certain jobs). The amount depends on the job type and the client (for example: a jeweler job for a wealthy client pays more than a harvester job for a poor client). Jobs are unlimited! You can do them as many times as you want.
 
 Job-related equipment can be purchased at Jensine's “Good as New” Merchandise in the Imperial City, Market District (items are restocked regularly; waiting a few hours is enough). You can also find the tools required to perform your jobs from the following NPCs:
+<details>
+  <summary>Click to expand</summary>
 - Norbert Lelles, Lelles' Quality Merchandise in Anvil
 - Nilawen, The Fair Deal in Bravil
 - Suurootan, Novaroma in Bruma
@@ -163,11 +166,12 @@ Job-related equipment can be purchased at Jensine's “Good as New” Merchandis
 - Seed-Neeus, Northern Goods and Trade in Chorrol
 - Gundalas, Best Goods and Guarantees in Leyawiin
 - Gunder, Colovian Traders in Skingrad
-
+</details>
 Job Contracts are available from innkeepers at regular intervals (a few hours). You cannot take on multiple jobs at once. Accepting a new contract cancels the current one (the components used will not be returned).
 
 Here are the jobs currently available:
-
+<details>
+  <summary>Click to expand</summary>
 - **HARVESTER** - You must harvest the grapes and then make the delivery for multiple clients. Equip the Harvest Basket, head to the vineyards near Skingrad (southwest of Skingrad), and crouch to start harvesting. You don’t need to interact directly with the vines.
 
 - **JEWELER** - Craft various types of jewelry and deliver them afterwards. This job pays more due to the rarity of its materials. Equip the Jewelry Pliers, then sit down to start working. May require: Gold Nugget, Silver Nugget, and gems (not flawed/flawless).
@@ -181,6 +185,7 @@ Here are the jobs currently available:
 - **BUILDER** - Repair Kvatch, small inns, and other damaged structures through hard manual labor. Clients will pay you on site. Equip the Builder Hammer, go to the repair site, crouch, and repeatedly strike the structure that needs fixing. This activity requires effort and only works if your fatigue level is not empty. Read the Builder Note provided when accepting the contract for more details.
 
 - **HUNTER** - Hunt animals and monsters to collect their hides, meat, and other ingredients. Collect the requested items, then deliver the hunter package to the client. The details of the client’s request can be found on the Hunter note. If you already have the items requested by the client, the Hunter package will be prepared and ready for delivery.
+</details>
 ***
 ## <p align="center"> SMITHING
 ![banner image](https://raw.githubusercontent.com/sasquatch678/A-Painted-World---Remastered/refs/heads/main/Images/smithing.png)
