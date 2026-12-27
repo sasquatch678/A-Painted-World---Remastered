@@ -105,13 +105,16 @@ To start the main quest you will need to commit a crime ([or become falsely accu
 ## Linux/Steam Deck
 
 In order for UE4SS to launch correctly you need to follow the steps below.
-1. Take the dwmapi.dll from the UE4SS-32-3-0-1-447-1752753994.zip archive in the downloads folder
+
+1. Take the dwmapi.dll from the UE4SS new 32 3.0.1-1164 2026-10-10T16-39Z hKXWt02Lk.zip archive in the downloads folder
 2. Place it in mods\UE4SS for OblivionRemastered\Root\OblivionRemastered\Binaries\Win64
 3. Force Proton to use the native app-local proxy: WINEDLLOVERRIDES=dwmapi=n,b
 
-Failure to do so will result in frequent crashes and other unexpected behavior.
+You will also need to download and install the Proton experimental file of [Mainspring Loader](https://www.nexusmods.com/oblivionremastered/mods/5799?tab=files).
 
-If you also want to launch the game through GSLoader (required for some minor game setting changes) you will also need to follow the instructions here https://discord.com/channels/1341621784767627264/1442573332577910855/1539520323525943296 - Otherwise, changing the dropdown in MO2 to launch the game through MagicLoader or OBSE should be fine.
+Once that's all done, download the preconfigured Altar.ini file [here](https://drive.google.com/file/d/1rmcSh2cPyo8fuQlsIQC6BIzIrUSnbiGp/view?usp=drive_link) and place it in Documents\My Games\Oblivion Remastered\Saved\Config\Windows (not sure what the exact path is on Linux). This will change some perk values, stat regen settings, and the multipliers the ingame difficulty options use.
+
+You will then need to change the dropdown in MO2 to launch the game through OBSE.
 
 Ultimately I am not and have never been a linux user, so the support I can offer is limited. Feel free to post in Discord if you need help anyway, and if someone can help hopefully they will.
 
@@ -120,17 +123,12 @@ Ultimately I am not and have never been a linux user, so the support I can offer
 A Painted World - Remastered comes with several customization options. 
 
 - There is an optional custom patch made specifically for the modlist which unlevels the entire game. This includes enemies, loot, quest rewards, everything. If you choose to disable this, the list will use a hybrid system where enemies, loot and quest rewards are leveled, but enemies only scale up to a certain cap and quest rewards will automatically upgrade when you reach a new level threshold.
-
-- There are three (four if you count reverting to vanilla) options for the leveling system, including both versions of [Mad Experience](https://www.nexusmods.com/oblivionremastered/mods/4881) and [Alternative Leveling](https://www.nexusmods.com/oblivionremastered/mods/2138).
-
-- [Core Survival](https://www.nexusmods.com/oblivionremastered/mods/3037) is disabled by default, but is a great needs mod which adds a lot of new customizable features you can read about on the modpage.
-
-- **Ultrawide Support** can be found under the "ULTRAWIDE SUPPORT" section of Mod Organizer 2. Be sure to disable the 16x9 version of the mods in this section for full support.
-  
-- **No Fast Travel Remastered** can be enabled if you want to play without fast travel ([there are alternate methods of travel in the list](https://github.com/sasquatch678/A-Painted-World---Remastered/blob/main/Gameplay/Miscellaneous.md#-travel)).
+- There are two (three if you count reverting to vanilla) options for the leveling system, including the experience system from [Mastery - Skill Trees - XP and Balance](https://www.nexusmods.com/oblivionremastered/mods/5828) and [Champion's Ballad](https://www.nexusmods.com/oblivionremastered/mods/5764).
+- Ultrawide Support can be found under the "RESOLUTION" section of Mod Organizer 2.
+- There are also optional mods to make certain items weightless, disable fast travel, wear robes with other item slots, and remove the requirements to progress through the mages/fighters/thieves guild.
 
 >[!TIP]
->You should not mess with the load order after changing any of these options. They have already been patched for the rest of the modlist where applicable if you just leave them in their default locations.
+>You should not change the load order after changing any of these options. They have already been patched for the rest of the modlist where applicable if you just leave them in their default locations.
 
 If you add any new mods yourself or change major game functions through the ingame mods menu or ini files you will void all official support for the modlist.
 
@@ -140,24 +138,7 @@ If you add any new mods yourself or change major game functions through the inga
 ## Known Issues
 ***
 
-<details><summary>View content</summary>
-Sometimes the game can crash on launch or when starting a new game. It's completely random, but I've noticed this happens more often after disabling or enabling any mod and believe it is a timing issue with MO2's usvfs and UE4SS. Just retry launching the game a couple times if this happens, especially after changing anything in the optional mods section.
-/<br>
-Ways to Mitigate this:
-/<br>
-- avoid alt tabbing or moving to a different window while the game is starting up
-- lower your graphics settings from the main menu
-- close other apps running in the background
-</details>
-
-<details><summary>View content</summary>
-If you use FSR and experience menu flickering, in your engine.ini (Documents\My Games\Oblivion Remastered\Saved\Config\Windows\Engine.ini), add:
-
-`[SystemSettings]`\
-`r.FidelityFX.FI.AllowAsyncWorkloads=1`
-
-If you don't have \[SystemSettings], just add it.
-</details>
+None at this time.
 
 ## Updating the modlist
 
