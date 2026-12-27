@@ -1,5 +1,32 @@
 ![banner image](https://raw.githubusercontent.com/sasquatch678/A-Painted-World---Remastered/refs/heads/main/Images/sunrise.png)
 
+# <p align="center">1.2.4 / Revision 31</p>
+
+***
+
+## ADDED
+- ModPort - replaces Magic Loader and TesSyncMap
+- Stay Opaque
+- Black Bow Recolor
+
+***
+
+## UPDATED
+- Oblivion Remastered Performance Fix
+- Infinitum Compendium
+
+***
+
+## REMOVED 
+- Magic Loader - redundant
+- TesSyncMap Injector - redundant
+- Async Shader Compiler - redundant
+
+***
+
+## CHANGES
+- restructured all ue4ss mods to better support linux users - no affect on windows
+
 # <p align="center">1.2.3 / Revision 28</p>
 
 ***
