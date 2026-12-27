@@ -64,6 +64,7 @@ Blessings are received by visiting an altar, and build up a moderate amount of D
 | Talos | +5 Strength, Cure Disease & Restore Strength | +10 Strength, Cure Disease & Restore Strength | +15 Strength, Cure Disease & Restore Strength, +10 Blade, Blunt, Hand to Hand |
 | Zenithar | +5 Luck, Cure Disease & Restore Luck | +10 Luck, Cure Disease & Restore Luck | +10 Luck, Cure Disease & Restore Luck, +5 All skills
 </details>
+
 #### PRAYERS
 Prayers are learned by visiting an altar, and can be used once a day. They grant a blessing of tier 1 strength and build up a small amount of Devotion. Praying while out on adventure will often increase the strength of your next altar blessing﻿﻿.
 
