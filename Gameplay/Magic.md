@@ -66,27 +66,7 @@ All summons now have a graphical effect to make it clear these are summons and n
 Conjuration is the art of summoning Daedra so it makes sense various shivering isle creatures can be summoned as they are daedric creations of Sheogorath. All Shivering Isles summons have a chance to summon the mania or dementia version of them. Note all new summon spells will not replace existing standard summons when cast. They can only be cast when other summons expire. They can be cast to replace themselves though.
 #### Longer Lasting spells
 Conjuration spells never last very long (Many at 15 seconds) so I have tweaked magic effects directly to at last be of use.
-#### Bound Weapons
-Based on your Conjuration level, you unlock the following perks for bound weapons: <br/>
 
-Conjuration 25 – Soul Stealer
-Your bound weapons automatically cast Soul Trap on hit.
-
-Conjuration 50 – Mystic Binding: Rank 1
-Your bound weapons deal increased damage (+3).
-
-Conjuration 60 - Hollow Binding
-Bound weapons lower targets magic resist by 15% on hit for 10 seconds.
-
-Conjuration 75 – Oblivion Binding
-Bound weapons will banish level 15 or lower Daedra, and turn Undead level 15 or lower.
-Daedra above level 15 will instead take 10 points of Shock damage.
-
-Conjuration 90 – Mystic Binding: Rank 2
-Your bound weapons deal additional increased damage (+3). (Stacks with Rank 1 for +6 total).
-
-Conjuration 100 - Elemental Conflux
-While near an elemental atronach you've summoned, bound weapons deal 10 points of elemental damage. (Element is based on atronach).
 #### Necromancy
 Each filled Black Soul Gem in your inventory will increase the combat related attributes and skills of your undead summons by two points each. This buff maxes-out when you have 30 Filled Black Soul Gems. This gives Necromancer players a reason to stockpile Black Soul Gems beyond enchanting and roleplaying reasons.
 
